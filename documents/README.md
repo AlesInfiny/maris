@@ -55,7 +55,6 @@ documents フォルダー配下のフォルダー、ファイルの配置は以�
 |               |                  |                       | migration          |                     |                                               |
 |               |                  |                       | modern-dev-process |                     |                                               |
 |               | samples          |                       |                    |                     | サンプルアプリケーション解説                  |
-|               |                  | azure-ad-b2c          |                    |                     | Azure AD B2C の認証を利用するサンプル解説     |
 |               |                  | console-app-with-di   |                    |                     | コンソールアプリの要件別サンプル解説          |
 |               |                  | downloads             |                    |                     | サンプルアプリケーションコード置き場(zip圧縮) |
 |               | stylesheets      |                       |                    |                     | 既定のスタイルシートの上書き設定              |
