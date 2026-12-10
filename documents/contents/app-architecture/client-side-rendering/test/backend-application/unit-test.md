@@ -64,7 +64,7 @@ IDE および CI ツールを利用して、自動的に各ツールによるテ
 
 上記の目的を達成するため、 AlesInfiny Maia では以下のテストフレームワークを用いて UT0 を行います。
 
-- [xUnit v3 :material-open-in-new:](https://xunit.net/index.html?tabs=cs){ target=_blank }
+- [xunit.v3 :material-open-in-new:](https://www.nuget.org/packages/xunit.v3){ target=_blank }
     - .NET のテストフレームワークです。
 - [Moq :material-open-in-new:](https://github.com/devlooped/moq){ target=_blank }
     - .NET のユニットテストでモックを作成するためのライブラリです。
