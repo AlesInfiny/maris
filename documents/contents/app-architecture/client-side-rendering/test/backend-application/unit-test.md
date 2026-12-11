@@ -42,7 +42,7 @@ UT0 は、静的テストと動的テストで構成します。
     除外設定は `.editorconfig` に集約し、除外する理由をコメントとして必ず残します。
     `.editorconfig` の実装方法の詳細は、以下を参照してください。
 
-    - [StyleCop Analyzers の設定](../../../../guidebooks/how-to-develop/csr/dotnet/project-settings.md#editorconfig-editorconfig)
+    - [StyleCop Analyzers の設定](../../../../guidebooks/how-to-develop/csr/dotnet/project-settings.md#editorconfig)
 
     ソースコード中の `#!csharp SuppressMessageAttribute` による個別の抑制は、除外の全体像が把握できなくなるため原則使用しません。
     テストコードで日本語のメソッド名を使用する場合のように、意図的にコーディング規約と異なる記述を許容する場合も、同様に設定ファイルで管理します。
