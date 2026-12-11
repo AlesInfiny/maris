@@ -62,7 +62,7 @@ IDE および CI ツールを利用して、自動的に各ツールによるテ
 
 ### 動的テストで利用するツール {#dynamic-testing-tools}
 
-上記の目的を達成するため、 AlesInfiny Maia では以下のテストフレームワークを用いて UT0 を行います。
+上記の目的を達成するため、 AlesInfiny Maris では以下のテストフレームワークを用いて UT0 を行います。
 
 - [xunit.v3 :material-open-in-new:](https://www.nuget.org/packages/xunit.v3){ target=_blank }
     - .NET のテストフレームワークです。
