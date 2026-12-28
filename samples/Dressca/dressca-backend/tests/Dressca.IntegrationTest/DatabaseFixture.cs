@@ -2,7 +2,6 @@
 using Microsoft.Data.SqlClient;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Hosting;
-using Xunit;
 
 [assembly: AssemblyFixture(typeof(Dressca.IntegrationTest.DatabaseFixture))]
 
