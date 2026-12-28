@@ -1,8 +1,9 @@
-using System.Net.Http.Json;
+﻿using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
 using Dressca.Web.Consumer.Dto.Baskets;
 using Dressca.Web.Consumer.Dto.Ordering;
+using Maris.Data.Testing.Xunit;
 
 namespace Dressca.IntegrationTest;
 
@@ -15,10 +16,10 @@ public class ShoppingTest(IntegrationTestWebApplicationFactory<Program> factory)
     private readonly HttpClient client = factory.CreateClient();
 
     [Fact]
+    [ExecuteSql(SqlExecutionPhase.BeforeTest, "ClearExistedData.sql")]
     public async Task 買い物かごに入れた商品を注文できる()
     {
         // Arrange
-        await this.factory.InitializeDatabaseAsync();
         var postBasketItemsRequest = CreateBasketItemsRequest();
         var postOrderRequestJson = JsonSerializer.Serialize(CreateDefaultPostOrderRequest());
         var cancellationToken = TestContext.Current.CancellationToken;
@@ -42,10 +43,10 @@ public class ShoppingTest(IntegrationTestWebApplicationFactory<Program> factory)
     }
 
     [Fact]
+    [ExecuteSql(SqlExecutionPhase.BeforeTest, "ClearExistedData.sql")]
     public async Task Programで設定したCookieの設定がBuyerIdのCookieに反映されている()
     {
         // Arrange
-        await this.factory.InitializeDatabaseAsync();
         var postBasketItemsRequest = CreateBasketItemsRequest();
         var cancellationToken = TestContext.Current.CancellationToken;
 
