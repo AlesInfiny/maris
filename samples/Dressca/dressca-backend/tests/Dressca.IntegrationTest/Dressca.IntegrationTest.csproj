@@ -6,6 +6,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Maris.Data.Testing" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
     <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
@@ -16,4 +17,7 @@
     <ProjectReference Include="..\..\src\Dressca.Web.Consumer\Dressca.Web.Consumer.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Content Include="TestData\**\*.sql" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>
